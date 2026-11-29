@@ -1,0 +1,44 @@
+{
+  "name": "heic-a-jpg",
+  "version": "1.0.0",
+  "description": "Convierte fotos HEIC del iPhone a JPG en el navegador, sin subirlas. Motor de https://koptiva.com/heic-a-jpg",
+  "type": "module",
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "exports": {
+    ".": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "src",
+    "scripts",
+    "LICENSE",
+    "README.md"
+  ],
+  "keywords": [
+    "heic",
+    "jpg",
+    "iphone",
+    "converter",
+    "privacy",
+    "browser",
+    "javascript"
+  ],
+  "homepage": "https://koptiva.com/heic-a-jpg",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Tomaslopezh23/heic-a-jpg.git"
+  },
+  "license": "MIT",
+  "author": "Koptiva (https://koptiva.com)",
+  "scripts": {
+    "ejemplo": "esbuild ejemplo/main.js --bundle --format=esm --splitting --outdir=ejemplo/salida --servedir=ejemplo"
+  },
+  "dependencies": {
+    "heic-to": "^1.6.7",
+    "heic2any": "^0.0.4"
+  },
+  "devDependencies": {
+    "esbuild": "^0.27.2"
+  }
+}
